@@ -3,9 +3,7 @@
 namespace DiagramSample
 {
     public partial class MainPage : ContentPage
-    {
-        
-
+    {        
         public MainPage()
         {
             InitializeComponent();
@@ -51,7 +49,6 @@ namespace DiagramSample
                     Shape = NodeFlowShapes.PreDefinedProcess
                 },
             };
-
 
             node2.Style = style;
 
@@ -105,8 +102,6 @@ namespace DiagramSample
                 TargetID = "node3",
             };
             diagram.Connectors.Add(connector2);
-        }
-
-        
+        }        
     }
 }
